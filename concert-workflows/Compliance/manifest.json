@@ -6,12 +6,12 @@
       "name": "CIS OCP4 OSCO Compliance Scan",
       "path": "CIS_OCP4_OSCO_Compliance_Scan.zip",
       "description": "This workflow automates the CIS compliance scan for OpenShift clusters using OSCO, validates security policies, converts the results into YAML, and ingests them into Concert for compliance tracking.",
-      "integrations": ["Ansible", "IBM", "Common"]
+      "integrations": ["FaaS", "IBM", "Common"]
     },
     {
-      "name": "CIS RHEL9 OpenSCAP Compliance Scan",
+      "name": "CIS RHEL OpenSCAP Compliance Scan",
       "path": "CIS_RHEL9_OpenSCAP_Compliance_Scan.zip",
-      "description": "This workflow automates the CIS compliance scan for RHEL 9 using OpenSCAP, ensuring security compliance based on CIS benchmarks. The scan results are retrieved and uploaded into Concert for analysis.",
+      "description": "This workflow automates the CIS compliance scan for RHEL using OpenSCAP, ensuring security compliance based on CIS benchmarks. The scan results are retrieved and uploaded into Concert for analysis.",
       "integrations": ["IBM", "Common"]
     },
     {
@@ -46,7 +46,7 @@
     },
     {
       "name": "PostgreSQL Pod Level Compliance Scan",
-      "path": "Postgress_DB_SCAN_Pod_LevelL.zip",
+      "path": "Postgress_DB_SCAN_Pod_Level.zip",
       "description": "Scans a PostgreSQL pod on OpenShift against 62 database-level security controls and publishes the OSCAL results to IBM Concert.",
       "integrations": ["Ansible", "IBM"]
     },

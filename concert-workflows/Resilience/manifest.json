@@ -40,13 +40,13 @@
     },
     {
       "name": "Dynatrace Application Resilience Sample",
-      "path": "Dynatrace_Application_Resilience_sample.zip",
+      "path": "Dynatrace_Application_Resilience_Sample.zip",
       "description": "This workflow retrieves performance metrics from Dynatrace over a specified time period, calculates availability and error rates, and sends to the main flow.",
       "integrations": ["Dynatrace", "IBM"]
     },
     {
       "name": "Dynatrace Resilience Sample",
-      "path": "Dynatrace_Resilience_sample.zip",
+      "path": "Dynatrace_Resilience_Sample.zip",
       "description": "This workflow retrieves performance metrics from Dynatrace over a specified time period, calculates availability and error rates, and sends to the main flow.",
       "integrations": ["Dynatrace", "IBM"]
     },
