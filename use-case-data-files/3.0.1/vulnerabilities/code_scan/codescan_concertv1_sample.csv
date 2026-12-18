@@ -1,0 +1,4 @@
+CVE,Repository URL,Package,Package Version,Package Path,Severity,Score,Hasfix,Fixed Version,Description,Repository Name,Commit,Branch,FirstFound,status
+CVE-2026-1234,https://github.com/org/repo-a,lodash,4.17.20,/frontend/package.json,Critical,9.8,Yes,4.17.21,Prototype pollution vulnerability allowing remote code execution.,repo-a,,main,28/09/26,Open
+CVE-2025-5678,https://github.com/org/repo-b,django,4.2.1,/backend/requirements.txt,High,8.1,Yes,4.2.2,SQL injection vulnerability via improperly sanitized query parameters.,repo-b,,develop,30/09/26,Fix in progress
+CVE-2026-9012,https://github.com/org/repo-a,requests,2.31.0,/services/api/requirements.txt,Medium,5.3,No,N/A,Server-Side Request Forgery (SSRF) flaw when handling custom redirects.,repo-a,,main,01/10/26,
